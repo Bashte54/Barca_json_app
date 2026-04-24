@@ -1,0 +1,162 @@
+[
+  {
+    "nombre": "Robert Lewandowski",
+    "dorsal": 9,
+    "posicion": "Delantero centro",
+    "nacionalidad": "Polonia",
+    "edad": 35,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Robert_Lewandowski_2022_%28cropped%29.jpg/200px-Robert_Lewandowski_2022_%28cropped%29.jpg"
+  },
+  {
+    "nombre": "Lamine Yamal",
+    "dorsal": 27,
+    "posicion": "Extremo derecho",
+    "nacionalidad": "España",
+    "edad": 17,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Lamine_Yamal_2023.jpg/200px-Lamine_Yamal_2023.jpg"
+  },
+  {
+    "nombre": "Pedri",
+    "dorsal": 8,
+    "posicion": "Centrocampista",
+    "nacionalidad": "España",
+    "edad": 21,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Pedri.jpg/200px-Pedri.jpg"
+  },
+  {
+    "nombre": "Gavi",
+    "dorsal": 6,
+    "posicion": "Centrocampista",
+    "nacionalidad": "España",
+    "edad": 19,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Gavi_%28footballer%29.jpg/200px-Gavi_%28footballer%29.jpg"
+  },
+  {
+    "nombre": "Frenkie de Jong",
+    "dorsal": 21,
+    "posicion": "Mediocentro",
+    "nacionalidad": "Países Bajos",
+    "edad": 27,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Frenkie_de_Jong_2019.jpg/200px-Frenkie_de_Jong_2019.jpg"
+  },
+  {
+    "nombre": "Marc-André ter Stegen",
+    "dorsal": 1,
+    "posicion": "Portero",
+    "nacionalidad": "Alemania",
+    "edad": 32,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Marc-Andr%C3%A9_ter_Stegen_%28FC_Barcelona%29%2C_Mattias_Ekstr%C3%B6m_%28EKS%29_%2820910648614%29_%28cropped%29.jpg/200px-Marc-Andr%C3%A9_ter_Stegen_%28FC_Barcelona%29%2C_Mattias_Ekstr%C3%B6m_%28EKS%29_%2820910648614%29_%28cropped%29.jpg"
+  },
+  {
+    "nombre": "Ronald Araújo",
+    "dorsal": 4,
+    "posicion": "Defensa central",
+    "nacionalidad": "Uruguay",
+    "edad": 25,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/200px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg"
+  },
+  {
+    "nombre": "Jules Koundé",
+    "dorsal": 23,
+    "posicion": "Defensa central / Lateral",
+    "nacionalidad": "Francia",
+    "edad": 25,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jules_Kound%C3%A9_2019.jpg/200px-Jules_Kound%C3%A9_2019.jpg"
+  },
+  {
+    "nombre": "Alejandro Balde",
+    "dorsal": 3,
+    "posicion": "Lateral izquierdo",
+    "nacionalidad": "España",
+    "edad": 20,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Alejandro_Balde_2021.jpg/200px-Alejandro_Balde_2021.jpg"
+  },
+  {
+    "nombre": "İlkay Gündoğan",
+    "dorsal": 22,
+    "posicion": "Centrocampista",
+    "nacionalidad": "Alemania",
+    "edad": 33,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Ilkay_Gundogan_2016.jpg/200px-Ilkay_Gundogan_2016.jpg"
+  },
+  {
+    "nombre": "Raphinha",
+    "dorsal": 11,
+    "posicion": "Extremo",
+    "nacionalidad": "Brasil",
+    "edad": 27,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Raphinha_2021.jpg/200px-Raphinha_2021.jpg"
+  },
+  {
+    "nombre": "João Cancelo",
+    "dorsal": 2,
+    "posicion": "Lateral derecho",
+    "nacionalidad": "Portugal",
+    "edad": 30,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Jo%C3%A3o_Cancelo_2018.jpg/200px-Jo%C3%A3o_Cancelo_2018.jpg"
+  },
+  {
+    "nombre": "João Félix",
+    "dorsal": 14,
+    "posicion": "Mediapunta / Extremo",
+    "nacionalidad": "Portugal",
+    "edad": 24,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Jo%C3%A3o_F%C3%A9lix_2019.jpg/200px-Jo%C3%A3o_F%C3%A9lix_2019.jpg"
+  },
+  {
+    "nombre": "Andreas Christensen",
+    "dorsal": 15,
+    "posicion": "Defensa central",
+    "nacionalidad": "Dinamarca",
+    "edad": 28,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Andreas_Christensen_2018.jpg/200px-Andreas_Christensen_2018.jpg"
+  },
+  {
+    "nombre": "Sergi Roberto",
+    "dorsal": 20,
+    "posicion": "Lateral / Centrocampista",
+    "nacionalidad": "España",
+    "edad": 32,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Sergi_Roberto_2019.jpg/200px-Sergi_Roberto_2019.jpg"
+  },
+  {
+    "nombre": "Oriol Romeu",
+    "dorsal": 18,
+    "posicion": "Pivote",
+    "nacionalidad": "España",
+    "edad": 32,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Oriol_Romeu_2015.jpg/200px-Oriol_Romeu_2015.jpg"
+  },
+  {
+    "nombre": "Ferran Torres",
+    "dorsal": 7,
+    "posicion": "Extremo / Delantero",
+    "nacionalidad": "España",
+    "edad": 24,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Ferran_Torres_2021.jpg/200px-Ferran_Torres_2021.jpg"
+  },
+  {
+    "nombre": "Ansu Fati",
+    "dorsal": 10,
+    "posicion": "Extremo izquierdo",
+    "nacionalidad": "España",
+    "edad": 21,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ansu_Fati_2020.jpg/200px-Ansu_Fati_2020.jpg"
+  },
+  {
+    "nombre": "Pau Cubarsí",
+    "dorsal": 33,
+    "posicion": "Defensa central",
+    "nacionalidad": "España",
+    "edad": 17,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Pau_Cubars%C3%AD_2023.jpg/200px-Pau_Cubars%C3%AD_2023.jpg"
+  },
+  {
+    "nombre": "Fermín López",
+    "dorsal": 32,
+    "posicion": "Centrocampista",
+    "nacionalidad": "España",
+    "edad": 20,
+    "imagenUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Ferm%C3%ADn_L%C3%B3pez_2023.jpg/200px-Ferm%C3%ADn_L%C3%B3pez_2023.jpg"
+  }
+]
